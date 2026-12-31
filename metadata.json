@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Royale",
+  "description": "A tactile, mobile-first Ludo board game with local multiplayer, smart AI opponents, real-time online and private rooms, 3D dice, match history, and installable PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
